@@ -1,0 +1,26 @@
+Overview:
+You'll be creating a  object-oriented library management system that can manage books, patrons, and transactions while implementing inheritance, polymorphism, encapsulation, and modern C++ memory management techniques. 
+
+
+Class Hierarchy Design: 
+1. Library Items:
+- Base class: LibraryItem
+- Derived classes: Book, Magazine, DVD, etc.
+- Each with appropriate attributes and behaviors
+2. Library Users:
+- Base class: LibraryPatron
+- Different types of patrons with varying borrowing privileges
+- User authentication and profile management
+3. Library Transactions:
+- Classes to handle checkouts, returns, reservations, etc.
+- Transaction history and reporting
+
+
+Implementation Requirements:
+- Inheritance and Polymorphism: Create a well-designed class hierarchy with virtual functions
+- Encapsulation: Protect data with appropriate access modifiers and getters/setters
+- Memory Management: Use smart pointers (std::unique_ptr, std::shared_ptr) and RAII principles
+- Error Handling: Implement a custom exception hierarchy and proper error recovery
+- Unit Testing: Create comprehensive tests for key components
+- GenAI Integration: Use a GenAI tool to review your code and apply improvements
+- Keep the core files in the current directory, put the remaining files in corresponding generated sub-folder 
