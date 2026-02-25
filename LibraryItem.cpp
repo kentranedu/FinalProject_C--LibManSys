@@ -18,6 +18,10 @@ std::string Book::getType() const { return "Book"; }
 std::string Book::getAuthor() const { return author; }
 int Book::getPages() const { return pages; }
 
+std::unique_ptr<LibraryItem> Book::clone() const {
+    return std::make_unique<Book>(*this);
+}
+
 // Magazine.cpp
 #include "Magazine.h"
 
@@ -26,6 +30,10 @@ Magazine::Magazine(const std::string& id, const std::string& title, int issue)
 std::string Magazine::getType() const { return "Magazine"; }
 int Magazine::getIssue() const { return issue; }
 
+std::unique_ptr<LibraryItem> Magazine::clone() const {
+    return std::make_unique<Magazine>(*this);
+}
+
 // DVD.cpp
 #include "DVD.h"
 
@@ -33,3 +41,7 @@ DVD::DVD(const std::string& id, const std::string& title, int duration)
     : LibraryItem(id, title), duration(duration) {}
 std::string DVD::getType() const { return "DVD"; }
 int DVD::getDuration() const { return duration; }
+
+std::unique_ptr<LibraryItem> DVD::clone() const {
+    return std::make_unique<DVD>(*this);
+}

@@ -16,6 +16,7 @@ public:
     std::string getTitle() const;
     bool isCheckedOut() const;
     void setCheckedOut(bool status);
+    virtual std::unique_ptr<LibraryItem> clone() const = 0;
 };
 
 // ...existing code...
